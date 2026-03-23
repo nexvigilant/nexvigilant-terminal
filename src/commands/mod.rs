@@ -1,0 +1,11 @@
+// Copyright (c) 2026 Matthew Campion, PharmD; NexVigilant
+// All Rights Reserved. See LICENSE file for details.
+
+//! Tauri IPC command modules — bridge frontend to nexcore backends.
+
+pub mod cloud;
+pub mod health;
+pub mod pty;
+pub mod remote;
+pub mod shell;
+pub mod terminal;
